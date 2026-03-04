@@ -22,8 +22,8 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone <repository-url>
-cd TestTask
+git clone https://github.com/Kol1n-lang/TestTaskPosts
+cd TestTaskPosts
 ```
 
 ### 2. Создание и активация виртуального окружения
