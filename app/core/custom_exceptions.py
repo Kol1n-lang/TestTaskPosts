@@ -1,0 +1,2 @@
+class PostDoesNotExistsError(Exception):
+    pass
